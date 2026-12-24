@@ -1,0 +1,456 @@
+{
+ "days": 49,
+ "carts": 2548,
+ "walk": {
+  "listed": 8053024,
+  "sorted": 6869364,
+  "grouped": 5539294,
+  "busiest": 7459130,
+  "busiest_grouped": 6214334
+ },
+ "saving": {
+  "sorted": 0.14698329472257876,
+  "sorted_range": [
+   0.13658406469106488,
+   0.1563583132384525
+  ],
+  "both": 0.31214733744739864,
+  "both_range": [
+   0.2910213855192193,
+   0.33090310227284325
+  ],
+  "busiest": -0.08585452743514543,
+  "busiest_range": [
+   -0.10545426846949302,
+   -0.06234343550926824
+  ]
+ },
+ "groups": [
+  {
+   "carts_together": 5,
+   "saving": 0.24396450327231112,
+   "carts": 2673,
+   "median_wait_min": 0.0,
+   "p90_wait_min": 0.0
+  },
+  {
+   "carts_together": 10,
+   "saving": 0.2827422344699333,
+   "carts": 2608,
+   "median_wait_min": 0.0,
+   "p90_wait_min": 1.0
+  },
+  {
+   "carts_together": 20,
+   "saving": 0.31214733744739864,
+   "carts": 2561,
+   "median_wait_min": 0.0,
+   "p90_wait_min": 2.0
+  },
+  {
+   "carts_together": 40,
+   "saving": 0.334103064885936,
+   "carts": 2522,
+   "median_wait_min": 0.0,
+   "p90_wait_min": 3.0
+  }
+ ],
+ "starts": [
+  {
+   "start": [
+    403,
+    631
+   ],
+   "sorted": 0.14698329472257876,
+   "both": 0.31214733744739864,
+   "busiest": -0.08585452743514543
+  },
+  {
+   "start": [
+    686,
+    631
+   ],
+   "sorted": 0.1321375117756347,
+   "both": 0.2879568553134856,
+   "busiest": -0.08725901584438644
+  },
+  {
+   "start": [
+    66,
+    631
+   ],
+   "sorted": 0.22218739869082682,
+   "both": 0.3570243038550942,
+   "busiest": -0.06462503027592237
+  },
+  {
+   "start": [
+    403,
+    1471
+   ],
+   "sorted": 0.19132959994432996,
+   "both": 0.3088768003106528,
+   "busiest": -0.01299303537608254
+  }
+ ],
+ "daily": [
+  {
+   "day": "2023-08-01",
+   "carts": 26,
+   "listed": 75600,
+   "sorted": 67724,
+   "grouped": 46344
+  },
+  {
+   "day": "2023-08-02",
+   "carts": 7,
+   "listed": 15840,
+   "sorted": 15262,
+   "grouped": 10480
+  },
+  {
+   "day": "2023-08-03",
+   "carts": 25,
+   "listed": 72742,
+   "sorted": 66486,
+   "grouped": 53300
+  },
+  {
+   "day": "2023-08-04",
+   "carts": 10,
+   "listed": 29544,
+   "sorted": 26018,
+   "grouped": 23378
+  },
+  {
+   "day": "2023-08-07",
+   "carts": 69,
+   "listed": 219280,
+   "sorted": 181610,
+   "grouped": 162040
+  },
+  {
+   "day": "2023-08-08",
+   "carts": 27,
+   "listed": 79160,
+   "sorted": 69734,
+   "grouped": 51572
+  },
+  {
+   "day": "2023-08-09",
+   "carts": 26,
+   "listed": 89340,
+   "sorted": 73894,
+   "grouped": 59932
+  },
+  {
+   "day": "2023-08-10",
+   "carts": 32,
+   "listed": 115404,
+   "sorted": 98590,
+   "grouped": 80392
+  },
+  {
+   "day": "2023-08-13",
+   "carts": 52,
+   "listed": 161500,
+   "sorted": 139820,
+   "grouped": 96528
+  },
+  {
+   "day": "2023-08-15",
+   "carts": 50,
+   "listed": 176560,
+   "sorted": 152000,
+   "grouped": 122866
+  },
+  {
+   "day": "2023-08-16",
+   "carts": 38,
+   "listed": 92788,
+   "sorted": 80722,
+   "grouped": 61500
+  },
+  {
+   "day": "2023-08-17",
+   "carts": 49,
+   "listed": 82606,
+   "sorted": 74156,
+   "grouped": 59956
+  },
+  {
+   "day": "2023-08-18",
+   "carts": 1,
+   "listed": 4416,
+   "sorted": 4294,
+   "grouped": 4294
+  },
+  {
+   "day": "2023-08-21",
+   "carts": 1,
+   "listed": 4076,
+   "sorted": 3918,
+   "grouped": 3918
+  },
+  {
+   "day": "2023-08-22",
+   "carts": 190,
+   "listed": 639960,
+   "sorted": 554082,
+   "grouped": 425010
+  },
+  {
+   "day": "2023-08-23",
+   "carts": 6,
+   "listed": 18444,
+   "sorted": 16162,
+   "grouped": 16162
+  },
+  {
+   "day": "2023-08-24",
+   "carts": 123,
+   "listed": 332006,
+   "sorted": 287042,
+   "grouped": 229886
+  },
+  {
+   "day": "2023-08-28",
+   "carts": 101,
+   "listed": 325900,
+   "sorted": 282518,
+   "grouped": 223894
+  },
+  {
+   "day": "2023-08-29",
+   "carts": 28,
+   "listed": 95948,
+   "sorted": 81404,
+   "grouped": 62762
+  },
+  {
+   "day": "2023-08-30",
+   "carts": 51,
+   "listed": 188614,
+   "sorted": 151920,
+   "grouped": 118076
+  },
+  {
+   "day": "2023-08-31",
+   "carts": 68,
+   "listed": 203702,
+   "sorted": 178192,
+   "grouped": 152800
+  },
+  {
+   "day": "2023-09-01",
+   "carts": 47,
+   "listed": 127946,
+   "sorted": 110350,
+   "grouped": 73438
+  },
+  {
+   "day": "2023-09-05",
+   "carts": 57,
+   "listed": 193634,
+   "sorted": 170228,
+   "grouped": 139482
+  },
+  {
+   "day": "2023-09-06",
+   "carts": 34,
+   "listed": 109644,
+   "sorted": 89722,
+   "grouped": 64618
+  },
+  {
+   "day": "2023-09-07",
+   "carts": 35,
+   "listed": 108174,
+   "sorted": 97260,
+   "grouped": 71022
+  },
+  {
+   "day": "2023-09-08",
+   "carts": 18,
+   "listed": 70048,
+   "sorted": 58774,
+   "grouped": 41610
+  },
+  {
+   "day": "2023-09-10",
+   "carts": 77,
+   "listed": 90036,
+   "sorted": 89608,
+   "grouped": 89608
+  },
+  {
+   "day": "2023-09-12",
+   "carts": 89,
+   "listed": 355776,
+   "sorted": 295734,
+   "grouped": 242816
+  },
+  {
+   "day": "2023-09-13",
+   "carts": 59,
+   "listed": 176384,
+   "sorted": 154192,
+   "grouped": 124312
+  },
+  {
+   "day": "2023-09-17",
+   "carts": 77,
+   "listed": 153252,
+   "sorted": 146868,
+   "grouped": 146868
+  },
+  {
+   "day": "2023-09-18",
+   "carts": 2,
+   "listed": 5368,
+   "sorted": 4154,
+   "grouped": 4154
+  },
+  {
+   "day": "2023-09-19",
+   "carts": 148,
+   "listed": 493028,
+   "sorted": 398448,
+   "grouped": 303636
+  },
+  {
+   "day": "2023-09-21",
+   "carts": 115,
+   "listed": 374970,
+   "sorted": 317826,
+   "grouped": 250672
+  },
+  {
+   "day": "2023-09-25",
+   "carts": 100,
+   "listed": 272740,
+   "sorted": 234304,
+   "grouped": 202826
+  },
+  {
+   "day": "2023-09-26",
+   "carts": 6,
+   "listed": 30870,
+   "sorted": 24390,
+   "grouped": 19262
+  },
+  {
+   "day": "2023-09-29",
+   "carts": 5,
+   "listed": 19434,
+   "sorted": 15168,
+   "grouped": 10272
+  },
+  {
+   "day": "2023-10-02",
+   "carts": 214,
+   "listed": 719314,
+   "sorted": 605250,
+   "grouped": 509036
+  },
+  {
+   "day": "2023-10-03",
+   "carts": 6,
+   "listed": 30306,
+   "sorted": 24602,
+   "grouped": 17536
+  },
+  {
+   "day": "2023-10-04",
+   "carts": 3,
+   "listed": 12870,
+   "sorted": 10878,
+   "grouped": 9720
+  },
+  {
+   "day": "2023-10-05",
+   "carts": 100,
+   "listed": 363574,
+   "sorted": 311982,
+   "grouped": 253400
+  },
+  {
+   "day": "2023-10-06",
+   "carts": 62,
+   "listed": 183928,
+   "sorted": 157394,
+   "grouped": 129684
+  },
+  {
+   "day": "2023-10-10",
+   "carts": 1,
+   "listed": 2422,
+   "sorted": 2422,
+   "grouped": 2422
+  },
+  {
+   "day": "2023-10-11",
+   "carts": 14,
+   "listed": 51162,
+   "sorted": 42316,
+   "grouped": 33898
+  },
+  {
+   "day": "2023-10-12",
+   "carts": 78,
+   "listed": 280058,
+   "sorted": 232910,
+   "grouped": 188772
+  },
+  {
+   "day": "2023-10-13",
+   "carts": 81,
+   "listed": 291352,
+   "sorted": 237752,
+   "grouped": 175502
+  },
+  {
+   "day": "2023-10-16",
+   "carts": 54,
+   "listed": 224084,
+   "sorted": 185192,
+   "grouped": 155074
+  },
+  {
+   "day": "2023-10-17",
+   "carts": 28,
+   "listed": 103716,
+   "sorted": 86258,
+   "grouped": 71202
+  },
+  {
+   "day": "2023-10-18",
+   "carts": 36,
+   "listed": 102174,
+   "sorted": 90828,
+   "grouped": 80656
+  },
+  {
+   "day": "2023-10-19",
+   "carts": 22,
+   "listed": 83330,
+   "sorted": 69006,
+   "grouped": 62706
+  }
+ ],
+ "why": {
+  "aisles_a_cart": [
+   4.6526687598116165,
+   5.096546310832025
+  ],
+  "distance_from_start": [
+   451.26997467611113,
+   391.60423516102804
+  ]
+ },
+ "exact": {
+  "carts": 200,
+  "same": 195,
+  "extra": 0.0009730283373163839
+ }
+}
