@@ -1,0 +1,17 @@
+# Everything a warehouse would change to use this on its own floor.
+floor:
+  # Walkable lines on the map, from the published navigation points (map units).
+  aisles_y: [-29, 61, 151, 241, 331, 421, 511, 631, 751, 841, 931, 1021, 1111, 1201, 1291, 1381, 1471]
+  corridors_x: [66, 403, 686]
+  right_corridor_from_y: 631   # the right corridor does not reach the first aisles
+  start: [403, 631]            # assumption: the data does not say where carts start
+  other_starts: [[686, 631], [66, 631], [403, 1471]]
+cart:
+  pairs: 24                    # the most common load in the real pick lists
+group:
+  carts_together: 20           # how many carts are planned at once
+  also_try: [5, 10, 40]
+study:
+  test_from: "2023-08-01"      # shelf moves are chosen before this day, results are after it
+  bootstrap: 2000
+  seed: 7
