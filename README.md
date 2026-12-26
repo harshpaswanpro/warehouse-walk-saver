@@ -1,5 +1,7 @@
 # Warehouse Walk Saver
 
+> **Can pickers walk less without moving a shelf?** Yes, 31% less on 2,548 real cart runs.
+
 **Warehouse pickers can walk 31% less without moving a single shelf.** This tool reads a day's pick lists and a shelf map, puts orders that sit near each other on the same cart, and writes each list in the shortest walking order.
 
 **[Push a cart through the 3D warehouse](https://harshpaswanpro.github.io/warehouse-walk-saver/)**
@@ -73,3 +75,5 @@ Rodrigo Furlan de Assis, *Order Picking Dataset from a Warehouse of a Footwear M
 | `docs/index.html` | the 3D page, one file, no libraries |
 
 Built with AI assistance. Code is under the MIT licence.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
